@@ -1,0 +1,840 @@
+{
+  "suppliers": [
+    {
+      "id": "SUP001",
+      "name": "Nairobi Office Supplies Ltd",
+      "address": "Westlands, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP002",
+      "name": "East Africa Electronics",
+      "address": "Industrial Area, Mombasa, Kenya"
+    },
+    {
+      "id": "SUP003",
+      "name": "Kenya Stationery Co.",
+      "address": "Kilimani, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP004",
+      "name": "Savannah Furniture Traders",
+      "address": "Nakuru, Kenya"
+    },
+    {
+      "id": "SUP005",
+      "name": "Tech Solutions Africa",
+      "address": "Upper Hill, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP006",
+      "name": "Coastal Office Mart",
+      "address": "Nyali, Mombasa, Kenya"
+    },
+    {
+      "id": "SUP007",
+      "name": "Highlands IT Supplies",
+      "address": "Kericho, Kenya"
+    },
+    {
+      "id": "SUP008",
+      "name": "Lake Basin Traders",
+      "address": "Kisumu, Kenya"
+    },
+    {
+      "id": "SUP009",
+      "name": "Prime Electricals Ltd",
+      "address": "Thika, Kenya"
+    },
+    {
+      "id": "SUP010",
+      "name": "Urban Workspace Solutions",
+      "address": "CBD, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP011",
+      "name": "Elite Printing Services",
+      "address": "Ngong Road, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP012",
+      "name": "Greenfield Agro Supplies",
+      "address": "Eldoret, Kenya"
+    },
+    {
+      "id": "SUP013",
+      "name": "Smart Tech Distributors",
+      "address": "Ruaka, Kenya"
+    },
+    {
+      "id": "SUP014",
+      "name": "Capital Cleaning Services",
+      "address": "South C, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP015",
+      "name": "Metro Hardware Ltd",
+      "address": "Athi River, Kenya"
+    },
+    {
+      "id": "SUP016",
+      "name": "Digital World Kenya",
+      "address": "Westlands, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP017",
+      "name": "Office Comfort Furnishers",
+      "address": "Ruiru, Kenya"
+    },
+    {
+      "id": "SUP018",
+      "name": "PowerLine Solutions",
+      "address": "Industrial Area, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP019",
+      "name": "Express Stationers",
+      "address": "Kasarani, Nairobi, Kenya"
+    },
+    {
+      "id": "SUP020",
+      "name": "Summit Business Supplies",
+      "address": "Nyeri, Kenya"
+    }
+  ],
+  "bills": [
+    {
+      "id": "1",
+      "billNumber": "BILL-2026-001",
+      "supplierId": "SUP001",
+      "supplierName": "Nairobi Office Supplies Ltd",
+      "supplierAddress": "Westlands, Nairobi, Kenya",
+      "billDate": "2026-01-10",
+      "dueDate": "2026-02-09",
+      "referenceNumber": "INV-NS-9847",
+      "status": "paid",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "A4 Paper (500 sheets)",
+          "quantity": 50,
+          "unitPrice": 450,
+          "tax": 7200,
+          "lineTotal": 22500
+        },
+        {
+          "id": "2",
+          "description": "Ballpoint Pens (Box of 50)",
+          "quantity": 10,
+          "unitPrice": 800,
+          "tax": 1280,
+          "lineTotal": 8000
+        }
+      ],
+      "subtotal": 30500,
+      "taxTotal": 8480,
+      "totalAmount": 38980,
+      "amountPaid": 38980,
+      "balanceDue": 0,
+      "payments": [
+        {
+          "id": "PAY-001",
+          "date": "2026-01-15",
+          "method": "Bank Transfer",
+          "amount": 38980,
+          "reference": "TRX-2026-001"
+        }
+      ],
+      "createdBy": "John Kamau",
+      "createdOn": "2026-01-10T09:30:00",
+      "lastUpdatedOn": "2026-01-15T14:20:00"
+    },
+    {
+      "id": "2",
+      "billNumber": "BILL-2026-002",
+      "supplierId": "SUP002",
+      "supplierName": "East Africa Electronics",
+      "supplierAddress": "Industrial Area, Mombasa, Kenya",
+      "billDate": "2026-01-12",
+      "dueDate": "2026-02-11",
+      "referenceNumber": "EAE-2026-456",
+      "status": "approved",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Desktop Computer - Dell OptiPlex",
+          "quantity": 5,
+          "unitPrice": 65000,
+          "tax": 52000,
+          "lineTotal": 325000
+        },
+        {
+          "id": "2",
+          "description": "24\" LED Monitor",
+          "quantity": 5,
+          "unitPrice": 18000,
+          "tax": 14400,
+          "lineTotal": 90000
+        }
+      ],
+      "subtotal": 415000,
+      "taxTotal": 66400,
+      "totalAmount": 481400,
+      "amountPaid": 0,
+      "balanceDue": 481400,
+      "payments": [],
+      "createdBy": "Sarah Mwangi",
+      "createdOn": "2026-01-12T11:15:00",
+      "lastUpdatedOn": "2026-01-12T11:15:00"
+    },
+    {
+      "id": "3",
+      "billNumber": "BILL-2026-003",
+      "supplierId": "SUP003",
+      "supplierName": "Kenya Stationery Co.",
+      "supplierAddress": "Kilimani, Nairobi, Kenya",
+      "billDate": "2026-01-08",
+      "dueDate": "2026-02-07",
+      "referenceNumber": "KSC-JAN-2026",
+      "status": "partially-paid",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Office Desk",
+          "quantity": 3,
+          "unitPrice": 12000,
+          "tax": 5760,
+          "lineTotal": 36000
+        },
+        {
+          "id": "2",
+          "description": "Office Chair - Ergonomic",
+          "quantity": 3,
+          "unitPrice": 8500,
+          "tax": 4080,
+          "lineTotal": 25500
+        },
+        {
+          "id": "3",
+          "description": "Filing Cabinet",
+          "quantity": 2,
+          "unitPrice": 15000,
+          "tax": 4800,
+          "lineTotal": 30000
+        }
+      ],
+      "subtotal": 91500,
+      "taxTotal": 14640,
+      "totalAmount": 106140,
+      "amountPaid": 50000,
+      "balanceDue": 56140,
+      "payments": [
+        {
+          "id": "PAY-002",
+          "date": "2026-01-10",
+          "method": "M-Pesa",
+          "amount": 50000,
+          "reference": "MP-ABC123XYZ"
+        }
+      ],
+      "createdBy": "James Ochieng",
+      "createdOn": "2026-01-08T08:45:00",
+      "lastUpdatedOn": "2026-01-10T16:30:00"
+    },
+    {
+      "id": "4",
+      "billNumber": "BILL-2026-004",
+      "supplierId": "SUP004",
+      "supplierName": "Savannah Furniture Traders",
+      "supplierAddress": "Nakuru, Kenya",
+      "billDate": "2026-01-14",
+      "dueDate": "2026-02-13",
+      "referenceNumber": "SFT-2026-014",
+      "status": "pending",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Conference Table",
+          "quantity": 1,
+          "unitPrice": 85000,
+          "tax": 13600,
+          "lineTotal": 85000
+        }
+      ],
+      "subtotal": 85000,
+      "taxTotal": 13600,
+      "totalAmount": 98600,
+      "amountPaid": 0,
+      "balanceDue": 98600,
+      "payments": [],
+      "createdBy": "Alice Njeri",
+      "createdOn": "2026-01-14T10:00:00",
+      "lastUpdatedOn": "2026-01-14T10:00:00"
+    },
+    {
+      "id": "5",
+      "billNumber": "BILL-2026-005",
+      "supplierId": "SUP005",
+      "supplierName": "Tech Solutions Africa",
+      "supplierAddress": "Upper Hill, Nairobi, Kenya",
+      "billDate": "2026-01-15",
+      "dueDate": "2026-02-14",
+      "referenceNumber": "TSA-INV-7721",
+      "status": "paid",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Network Router",
+          "quantity": 2,
+          "unitPrice": 28000,
+          "tax": 8960,
+          "lineTotal": 56000
+        }
+      ],
+      "subtotal": 56000,
+      "taxTotal": 8960,
+      "totalAmount": 64960,
+      "amountPaid": 64960,
+      "balanceDue": 0,
+      "payments": [
+        {
+          "id": "PAY-005",
+          "date": "2026-01-16",
+          "method": "Bank Transfer",
+          "amount": 64960,
+          "reference": "TRX-005"
+        }
+      ],
+      "createdBy": "Daniel Mutua",
+      "createdOn": "2026-01-15T09:10:00",
+      "lastUpdatedOn": "2026-01-16T12:00:00"
+    },
+    {
+      "id": "6",
+      "billNumber": "BILL-2026-006",
+      "supplierId": "SUP006",
+      "supplierName": "Coastal Office Mart",
+      "supplierAddress": "Nyali, Mombasa, Kenya",
+      "billDate": "2026-01-16",
+      "dueDate": "2026-02-15",
+      "referenceNumber": "COM-1601",
+      "status": "approved",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Printer Toner",
+          "quantity": 6,
+          "unitPrice": 12000,
+          "tax": 11520,
+          "lineTotal": 72000
+        }
+      ],
+      "subtotal": 72000,
+      "taxTotal": 11520,
+      "totalAmount": 83520,
+      "amountPaid": 0,
+      "balanceDue": 83520,
+      "payments": [],
+      "createdBy": "Mary Atieno",
+      "createdOn": "2026-01-16T14:40:00",
+      "lastUpdatedOn": "2026-01-16T14:40:00"
+    },
+    {
+      "id": "7",
+      "billNumber": "BILL-2026-007",
+      "supplierId": "SUP007",
+      "supplierName": "Highlands IT Supplies",
+      "supplierAddress": "Kericho, Kenya",
+      "billDate": "2026-01-17",
+      "dueDate": "2026-02-16",
+      "referenceNumber": "HIT-772",
+      "status": "pending",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Laptop Bag",
+          "quantity": 15,
+          "unitPrice": 3500,
+          "tax": 8400,
+          "lineTotal": 52500
+        }
+      ],
+      "subtotal": 52500,
+      "taxTotal": 8400,
+      "totalAmount": 60900,
+      "amountPaid": 0,
+      "balanceDue": 60900,
+      "payments": [],
+      "createdBy": "Peter Langat",
+      "createdOn": "2026-01-17T10:25:00",
+      "lastUpdatedOn": "2026-01-17T10:25:00"
+    },
+    {
+      "id": "8",
+      "billNumber": "BILL-2026-008",
+      "supplierId": "SUP008",
+      "supplierName": "Lake Basin Traders",
+      "supplierAddress": "Kisumu, Kenya",
+      "billDate": "2026-01-18",
+      "dueDate": "2026-02-17",
+      "referenceNumber": "LBT-889",
+      "status": "paid",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Office Shelves",
+          "quantity": 4,
+          "unitPrice": 22000,
+          "tax": 14080,
+          "lineTotal": 88000
+        }
+      ],
+      "subtotal": 88000,
+      "taxTotal": 14080,
+      "totalAmount": 102080,
+      "amountPaid": 102080,
+      "balanceDue": 0,
+      "payments": [
+        {
+          "id": "PAY-008",
+          "date": "2026-01-19",
+          "method": "M-Pesa",
+          "amount": 102080,
+          "reference": "MP-LBT008"
+        }
+      ],
+      "createdBy": "Kevin Odhiambo",
+      "createdOn": "2026-01-18T08:30:00",
+      "lastUpdatedOn": "2026-01-19T09:00:00"
+    },
+    {
+      "id": "9",
+      "billNumber": "BILL-2026-009",
+      "supplierId": "SUP009",
+      "supplierName": "Prime Electricals Ltd",
+      "supplierAddress": "Thika, Kenya",
+      "billDate": "2026-01-19",
+      "dueDate": "2026-02-18",
+      "referenceNumber": "PEL-009",
+      "status": "approved",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Extension Cables",
+          "quantity": 20,
+          "unitPrice": 1500,
+          "tax": 4800,
+          "lineTotal": 30000
+        }
+      ],
+      "subtotal": 30000,
+      "taxTotal": 4800,
+      "totalAmount": 34800,
+      "amountPaid": 0,
+      "balanceDue": 34800,
+      "payments": [],
+      "createdBy": "Lucy Wanjiku",
+      "createdOn": "2026-01-19T15:10:00",
+      "lastUpdatedOn": "2026-01-19T15:10:00"
+    },
+    {
+      "id": "10",
+      "billNumber": "BILL-2026-010",
+      "supplierId": "SUP010",
+      "supplierName": "Urban Workspace Solutions",
+      "supplierAddress": "CBD, Nairobi, Kenya",
+      "billDate": "2026-01-20",
+      "dueDate": "2026-02-19",
+      "referenceNumber": "UWS-010",
+      "status": "paid",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Reception Desk",
+          "quantity": 1,
+          "unitPrice": 95000,
+          "tax": 15200,
+          "lineTotal": 95000
+        }
+      ],
+      "subtotal": 95000,
+      "taxTotal": 15200,
+      "totalAmount": 110200,
+      "amountPaid": 110200,
+      "balanceDue": 0,
+      "payments": [
+        {
+          "id": "PAY-010",
+          "date": "2026-01-21",
+          "method": "Bank Transfer",
+          "amount": 110200,
+          "reference": "TRX-010"
+        }
+      ],
+      "createdBy": "Brian Mwangi",
+      "createdOn": "2026-01-20T11:00:00",
+      "lastUpdatedOn": "2026-01-21T09:45:00"
+    },
+    {
+      "id": "11",
+      "billNumber": "BILL-2026-011",
+      "supplierId": "SUP011",
+      "supplierName": "Elite Printing Services",
+      "supplierAddress": "Ngong Road, Nairobi, Kenya",
+      "billDate": "2026-01-21",
+      "dueDate": "2026-02-20",
+      "referenceNumber": "EPS-011",
+      "status": "pending",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Business Cards Printing",
+          "quantity": 1000,
+          "unitPrice": 25,
+          "tax": 4000,
+          "lineTotal": 25000
+        }
+      ],
+      "subtotal": 25000,
+      "taxTotal": 4000,
+      "totalAmount": 29000,
+      "amountPaid": 0,
+      "balanceDue": 29000,
+      "payments": [],
+      "createdBy": "Irene Muthoni",
+      "createdOn": "2026-01-21T13:30:00",
+      "lastUpdatedOn": "2026-01-21T13:30:00"
+    },
+    {
+      "id": "12",
+      "billNumber": "BILL-2026-012",
+      "supplierId": "SUP012",
+      "supplierName": "Greenfield Agro Supplies",
+      "supplierAddress": "Eldoret, Kenya",
+      "billDate": "2026-01-22",
+      "dueDate": "2026-02-21",
+      "referenceNumber": "GAS-012",
+      "status": "approved",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Cleaning Chemicals",
+          "quantity": 30,
+          "unitPrice": 1800,
+          "tax": 8640,
+          "lineTotal": 54000
+        }
+      ],
+      "subtotal": 54000,
+      "taxTotal": 8640,
+      "totalAmount": 62640,
+      "amountPaid": 0,
+      "balanceDue": 62640,
+      "payments": [],
+      "createdBy": "Samuel Kiprotich",
+      "createdOn": "2026-01-22T09:20:00",
+      "lastUpdatedOn": "2026-01-22T09:20:00"
+    },
+    {
+      "id": "13",
+      "billNumber": "BILL-2026-013",
+      "supplierId": "SUP013",
+      "supplierName": "Smart Tech Distributors",
+      "supplierAddress": "Ruaka, Kenya",
+      "billDate": "2026-01-23",
+      "dueDate": "2026-02-22",
+      "referenceNumber": "STD-013",
+      "status": "paid",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Wireless Keyboards",
+          "quantity": 12,
+          "unitPrice": 4200,
+          "tax": 8064,
+          "lineTotal": 50400
+        }
+      ],
+      "subtotal": 50400,
+      "taxTotal": 8064,
+      "totalAmount": 58464,
+      "amountPaid": 58464,
+      "balanceDue": 0,
+      "payments": [
+        {
+          "id": "PAY-013",
+          "date": "2026-01-24",
+          "method": "M-Pesa",
+          "amount": 58464,
+          "reference": "MP-STD013"
+        }
+      ],
+      "createdBy": "Dennis Kimani",
+      "createdOn": "2026-01-23T16:00:00",
+      "lastUpdatedOn": "2026-01-24T10:00:00"
+    },
+    {
+      "id": "14",
+      "billNumber": "BILL-2026-014",
+      "supplierId": "SUP014",
+      "supplierName": "Capital Cleaning Services",
+      "supplierAddress": "South C, Nairobi, Kenya",
+      "billDate": "2026-01-24",
+      "dueDate": "2026-02-23",
+      "referenceNumber": "CCS-014",
+      "status": "approved",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Monthly Cleaning Service",
+          "quantity": 1,
+          "unitPrice": 40000,
+          "tax": 6400,
+          "lineTotal": 40000
+        }
+      ],
+      "subtotal": 40000,
+      "taxTotal": 6400,
+      "totalAmount": 46400,
+      "amountPaid": 0,
+      "balanceDue": 46400,
+      "payments": [],
+      "createdBy": "Faith Wairimu",
+      "createdOn": "2026-01-24T08:00:00",
+      "lastUpdatedOn": "2026-01-24T08:00:00"
+    },
+    {
+      "id": "15",
+      "billNumber": "BILL-2026-015",
+      "supplierId": "SUP015",
+      "supplierName": "Metro Hardware Ltd",
+      "supplierAddress": "Athi River, Kenya",
+      "billDate": "2026-01-25",
+      "dueDate": "2026-02-24",
+      "referenceNumber": "MHL-015",
+      "status": "pending",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Door Locks",
+          "quantity": 10,
+          "unitPrice": 5500,
+          "tax": 8800,
+          "lineTotal": 55000
+        }
+      ],
+      "subtotal": 55000,
+      "taxTotal": 8800,
+      "totalAmount": 63800,
+      "amountPaid": 0,
+      "balanceDue": 63800,
+      "payments": [],
+      "createdBy": "George Maina",
+      "createdOn": "2026-01-25T12:10:00",
+      "lastUpdatedOn": "2026-01-25T12:10:00"
+    },
+    {
+      "id": "16",
+      "billNumber": "BILL-2026-016",
+      "supplierId": "SUP016",
+      "supplierName": "Digital World Kenya",
+      "supplierAddress": "Westlands, Nairobi, Kenya",
+      "billDate": "2026-01-26",
+      "dueDate": "2026-02-25",
+      "referenceNumber": "DWK-016",
+      "status": "paid",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "External Hard Drives",
+          "quantity": 8,
+          "unitPrice": 9500,
+          "tax": 12160,
+          "lineTotal": 76000
+        }
+      ],
+      "subtotal": 76000,
+      "taxTotal": 12160,
+      "totalAmount": 88160,
+      "amountPaid": 88160,
+      "balanceDue": 0,
+      "payments": [
+        {
+          "id": "PAY-016",
+          "date": "2026-01-27",
+          "method": "Bank Transfer",
+          "amount": 88160,
+          "reference": "TRX-016"
+        }
+      ],
+      "createdBy": "Paul Otieno",
+      "createdOn": "2026-01-26T09:50:00",
+      "lastUpdatedOn": "2026-01-27T11:20:00"
+    },
+    {
+      "id": "17",
+      "billNumber": "BILL-2026-017",
+      "supplierId": "SUP017",
+      "supplierName": "Office Comfort Furnishers",
+      "supplierAddress": "Ruiru, Kenya",
+      "billDate": "2026-01-27",
+      "dueDate": "2026-02-26",
+      "referenceNumber": "OCF-017",
+      "status": "approved",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Visitor Chairs",
+          "quantity": 12,
+          "unitPrice": 6500,
+          "tax": 12480,
+          "lineTotal": 78000
+        }
+      ],
+      "subtotal": 78000,
+      "taxTotal": 12480,
+      "totalAmount": 90480,
+      "amountPaid": 0,
+      "balanceDue": 90480,
+      "payments": [],
+      "createdBy": "Agnes Chebet",
+      "createdOn": "2026-01-27T14:15:00",
+      "lastUpdatedOn": "2026-01-27T14:15:00"
+    },
+    {
+      "id": "18",
+      "billNumber": "BILL-2026-018",
+      "supplierId": "SUP018",
+      "supplierName": "PowerLine Solutions",
+      "supplierAddress": "Industrial Area, Nairobi, Kenya",
+      "billDate": "2026-01-28",
+      "dueDate": "2026-02-27",
+      "referenceNumber": "PLS-018",
+      "status": "pending",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "UPS Units",
+          "quantity": 4,
+          "unitPrice": 32000,
+          "tax": 20480,
+          "lineTotal": 128000
+        }
+      ],
+      "subtotal": 128000,
+      "taxTotal": 20480,
+      "totalAmount": 148480,
+      "amountPaid": 0,
+      "balanceDue": 148480,
+      "payments": [],
+      "createdBy": "Victor Mwenda",
+      "createdOn": "2026-01-28T10:40:00",
+      "lastUpdatedOn": "2026-01-28T10:40:00"
+    },
+    {
+      "id": "19",
+      "billNumber": "BILL-2026-019",
+      "supplierId": "SUP019",
+      "supplierName": "Express Stationers",
+      "supplierAddress": "Kasarani, Nairobi, Kenya",
+      "billDate": "2026-01-29",
+      "dueDate": "2026-02-28",
+      "referenceNumber": "ES-019",
+      "status": "paid",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Notebooks",
+          "quantity": 100,
+          "unitPrice": 300,
+          "tax": 4800,
+          "lineTotal": 30000
+        }
+      ],
+      "subtotal": 30000,
+      "taxTotal": 4800,
+      "totalAmount": 34800,
+      "amountPaid": 34800,
+      "balanceDue": 0,
+      "payments": [
+        {
+          "id": "PAY-019",
+          "date": "2026-01-30",
+          "method": "M-Pesa",
+          "amount": 34800,
+          "reference": "MP-ES019"
+        }
+      ],
+      "createdBy": "Ruth Kamene",
+      "createdOn": "2026-01-29T09:00:00",
+      "lastUpdatedOn": "2026-01-30T08:30:00"
+    },
+    {
+      "id": "20",
+      "billNumber": "BILL-2026-020",
+      "supplierId": "SUP020",
+      "supplierName": "Summit Business Supplies",
+      "supplierAddress": "Nyeri, Kenya",
+      "billDate": "2026-01-30",
+      "dueDate": "2026-03-01",
+      "referenceNumber": "SBS-020",
+      "status": "approved",
+      "lineItems": [
+        {
+          "id": "1",
+          "description": "Office Files",
+          "quantity": 60,
+          "unitPrice": 450,
+          "tax": 4320,
+          "lineTotal": 27000
+        }
+      ],
+      "subtotal": 27000,
+      "taxTotal": 4320,
+      "totalAmount": 31320,
+      "amountPaid": 0,
+      "balanceDue": 31320,
+      "payments": [],
+      "createdBy": "Joseph Ndungu",
+      "createdOn": "2026-01-30T15:45:00",
+      "lastUpdatedOn": "2026-01-30T15:45:00"
+    },
+    {
+      "id": "b2fe",
+      "billNumber": "BILL-2026-021",
+      "supplierId": "SUP001",
+      "supplierName": "Nairobi Office Supplies Ltd",
+      "supplierAddress": "Westlands, Nairobi, Kenya",
+      "billDate": "2026-01-30",
+      "dueDate": "2026-03-01",
+      "referenceNumber": "",
+      "status": "approved",
+      "lineItems": [
+        {
+          "id": "c6506521-779d-4a43-a2cd-3cc72da895c0",
+          "description": "weights",
+          "quantity": 6,
+          "unitPrice": 3000,
+          "tax": 2880,
+          "lineTotal": 18000
+        },
+        {
+          "id": "2ae14e9e-63fb-44b6-a8ce-df4fa9e0c7f7",
+          "description": "weighbridge",
+          "quantity": 3,
+          "unitPrice": 100000,
+          "tax": 48000,
+          "lineTotal": 300000
+        }
+      ],
+      "subtotal": 318000,
+      "taxTotal": 50880,
+      "totalAmount": 368880,
+      "balanceDue": 368880,
+      "amountPaid": 0,
+      "payments": [],
+      "createdOn": "2026-01-30T06:15:21.310Z",
+      "lastUpdatedOn": "2026-01-30T06:15:21.310Z",
+      "createdBy": "System User"
+    }
+  ]
+}
